@@ -13,4 +13,4 @@
 |                        |        4.  git  push        |                   将更改push到远程                    |
 |                        |                             |                                                       |
 
-![image-20200522103201968](C:\Users\15658\AppData\Roaming\Typora\typora-user-images\image-20200522103201968.png)
+![设置签名](http://www.fanruohong.club:8080/picture/image-20200522103201968.png)
